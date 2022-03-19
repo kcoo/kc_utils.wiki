@@ -1,4 +1,3 @@
-#### time
 * get_time
 ```python
 #:param num: 和unit配合使用计算时间
